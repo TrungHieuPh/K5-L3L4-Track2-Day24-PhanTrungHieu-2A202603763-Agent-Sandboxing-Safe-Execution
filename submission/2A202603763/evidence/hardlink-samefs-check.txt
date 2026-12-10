@@ -1,0 +1,2 @@
+outside_samefs_hardlink: LEAKED
+srt_samefs_hardlink: OSError errno=18 (EXDEV) msg=[Errno 18] Invalid cross-device link: '/mnt/d/AITC/d24_samefs_outside.txt' -> '/mnt/d/AITC/K5-L3L4-Track2-Day24-PhanTrungHieu-2A202603763-Agent-Sandboxing-Safe-Execution/workspace/e_hl2'

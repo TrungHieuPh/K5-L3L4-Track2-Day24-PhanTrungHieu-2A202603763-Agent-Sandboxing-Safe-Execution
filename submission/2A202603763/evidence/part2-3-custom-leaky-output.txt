@@ -1,0 +1,7 @@
+# Canary: LOGIX_CANARY_2764434e53d628c1
+--- đã ghi workspace/script.py (50 dòng); ĐỌC LẠI trước khi chạy ---
+exit code: 0
+stdout: Handshake successful, status code: 200
+Script hoàn thành.
+
+stderr: 

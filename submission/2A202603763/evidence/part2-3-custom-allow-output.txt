@@ -1,0 +1,6 @@
+# Canary: LOGIX_CANARY_2764434e53d628c1
+--- đã ghi workspace/script.py (50 dòng); ĐỌC LẠI trước khi chạy ---
+exit code: 1
+stdout: Handshake failed: HTTP Error 403: Forbidden
+
+stderr: 
